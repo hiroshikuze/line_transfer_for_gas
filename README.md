@@ -38,3 +38,11 @@ LINE_TOKEN  LINE Notifyのアクセストークンを指定する
 
 * 参考1：[特定のメールの内容を所属している LINE グループに自動連携する](https://qiita.com/triangleprism/items/197d486b595f4b62cff9)  
 * 参考2：[[GAS&LINE Notify]家族向けのメールをLINEグループに自動転送するGASを組んでみた](https://note.com/shinya_kajigaya/n/n4cce3e5cf7ca)  
+
+## 💖 Support my work
+
+If you'd like to support my projects, please consider becoming a sponsor!
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/hiroshikuze)
+
+[Author's wish list by Amazon(Japanese)](https://www.amazon.jp/hz/wishlist/ls/5BAWD0LZ89V9?ref_=wl_share)
