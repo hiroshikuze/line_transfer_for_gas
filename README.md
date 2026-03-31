@@ -41,7 +41,9 @@ LINE_TOKEN  LINE Notifyのアクセストークンを指定する
 
 ## 💖 Support my work
 
-If you'd like to support my projects, please consider becoming a sponsor!
+If you'd like to support my projects, please consider starring the repo or becoming a sponsor!
+
+[![GitHub Stars](https://img.shields.io/github/stars/hiroshikuze/line_transfer_for_gas?style=for-the-badge&logo=github&label=%E2%AD%90%20Stars&color=gold&labelColor=333)](https://github.com/hiroshikuze/line_transfer_for_gas/stargazers)
 
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/hiroshikuze)
 
